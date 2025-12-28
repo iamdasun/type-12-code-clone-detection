@@ -1,0 +1,38 @@
+[
+  {
+    "file1": "data/raw/Test.java",
+    "method1": "addition",
+    "start1": 15,
+    "end1": 18,
+    "file2": "data/raw/Test.java",
+    "method2": "addCopy",
+    "start2": 9,
+    "end2": 12,
+    "similarity": 1.0,
+    "type": "Type-2"
+  },
+  {
+    "file1": "data/raw/Test.java",
+    "method1": "addition",
+    "start1": 15,
+    "end1": 18,
+    "file2": "data/raw/Test.java",
+    "method2": "add",
+    "start2": 3,
+    "end2": 6,
+    "similarity": 1.0,
+    "type": "Type-2"
+  },
+  {
+    "file1": "data/raw/Test.java",
+    "method1": "addCopy",
+    "start1": 9,
+    "end1": 12,
+    "file2": "data/raw/Test.java",
+    "method2": "add",
+    "start2": 3,
+    "end2": 6,
+    "similarity": 1.0,
+    "type": "Type-2"
+  }
+]

@@ -1,0 +1,10 @@
+detection:
+  similarity_threshold: 0.7
+paths:
+  data:
+    processed: /home/iamdasun/SLIIT/Research/Code Clone Detection/type-12-code-clone-detection/code-clone-detector/evaluation_results/processed
+    raw: /home/iamdasun/SLIIT/Research/Datasets/BigCloneEval/ijadataset/bcb_reduced/2/default
+  index: /home/iamdasun/SLIIT/Research/Code Clone Detection/type-12-code-clone-detection/code-clone-detector/evaluation_results/index
+  output: /home/iamdasun/SLIIT/Research/Code Clone Detection/type-12-code-clone-detection/code-clone-detector/evaluation_results
+preprocessing:
+  min_tokens: 50
